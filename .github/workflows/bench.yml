@@ -20,7 +20,7 @@ env:
   BAZEL_REPO: TrapsterDK/bazel
   # base: bazelbuild/bazel master. fix: base + keeping unmeasurable workers alive.
   BASE_SHA: 1d29529090d6bd00f701a6b752df43e5868f3a63
-  FIX_SHA: 85e9e6eafd43bd7620dfde5903b6cb31ed6ab802
+  FIX_SHA: 184a938f757d083a34767ed8e1ef42631018d453
 
 jobs:
   build:
